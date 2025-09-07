@@ -474,10 +474,3 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 <div align="center">
 
-**🎤 Speech AI v2.0 - Professional conversational AI with modern React frontend**
-
-[🚀 Quick Start](#-quick-start) • [🎨 UI Features](#-modern-ui-features) • [🔧 Configuration](#-configuration) • [🚀 Deploy](#-deployment)
-
-**Built with ❤️ using modern web technologies**
-
-</div>
