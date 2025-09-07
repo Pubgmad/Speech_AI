@@ -1,0 +1,49 @@
+# Speech AI v2.0 - Complete Dependencies (React Frontend)
+# Core web framework and API
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+
+# CORS and middleware
+python-multipart
+
+# HTTP clients
+aiohttp
+requests
+
+# WebSocket support
+websockets
+
+# Database
+sqlalchemy
+
+# Audio and Speech Processing
+openai-whisper
+torch
+torchaudio
+TTS
+librosa
+pydub
+numpy
+soundfile
+
+# NLP and Text Processing
+spacy
+sentence-transformers
+textblob
+
+# System monitoring and utilities
+psutil
+colorama
+
+# Development and testing
+pytest
+black
+flake8
+
+# Utilities
+python-dateutil
+
+# Note: React frontend dependencies are managed separately in frontend/package.json
+# Run 'npm install' in the frontend directory to install React dependencies
